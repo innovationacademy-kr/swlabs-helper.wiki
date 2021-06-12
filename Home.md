@@ -16,4 +16,4 @@
 
 
 # 유용한 링크
-[[Confidential] 링크 모음 - 노션](https://www.notion.so/epicarts2/491d9956fa644b459b73a473d0a6903b)
+[링크 모음 - 노션](https://www.notion.so/epicarts2/491d9956fa644b459b73a473d0a6903b)
