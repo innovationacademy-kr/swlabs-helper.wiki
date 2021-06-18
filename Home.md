@@ -5,7 +5,7 @@
 |날짜|회의록|
 |------|---|
 |2021-06-08|[1차회의](https://github.com/innovationacademy-kr/swlabs-helper/wiki/2021-06-08(화)-회의록)|
-|2021-06-14|2차회의|
+|2021-06-16|[2차회의](https://github.com/innovationacademy-kr/swlabs-helper/wiki/2021-06-16(수)-회의록)|
 
 
 # 환경 세팅 목록
