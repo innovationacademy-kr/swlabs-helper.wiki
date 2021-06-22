@@ -16,5 +16,5 @@
 
 
 # 공유 자료
-[유용한 링크 - 노션](https://www.notion.so/epicarts2/9b52eb26f3284a8c952b11db894a5a59)
-[시나리오 - 노션](https://www.notion.so/epicarts2/fc179b04b993419791e91036218c7ff6)
+- [유용한 링크 - 노션](https://www.notion.so/epicarts2/9b52eb26f3284a8c952b11db894a5a59)
+- [시나리오 - 노션](https://www.notion.so/epicarts2/fc179b04b993419791e91036218c7ff6)
