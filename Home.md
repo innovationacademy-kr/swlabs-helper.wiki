@@ -7,7 +7,9 @@
 |2021-06-08|[1차회의](https://github.com/innovationacademy-kr/swlabs-helper/wiki/2021-06-08(화)-회의록)|
 |2021-06-16|[2차회의](https://github.com/innovationacademy-kr/swlabs-helper/wiki/2021-06-16(수)-회의록)|
 |2021-06-18|[3차회의](https://github.com/innovationacademy-kr/swlabs-helper/wiki/2021-06-18(금)-회의록)|
-|2021-06-22|[4차회의](https://github.com/innovationacademy-kr/swlabs-helper/wiki/2021-06-23-(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+|2021-06-22|[4차회의](https://github.com/innovationacademy-kr/swlabs-helper/wiki/2021-06-23-(수)-회의록)
+|2021-06-25|[5차회의](https://github.com/innovationacademy-kr/swlabs-helper/wiki/2021-06-25(금)-회의록)|
+|2021-06-29|[6차회의](https://github.com/innovationacademy-kr/swlabs-helper/wiki/2021-06-29(화)-회의록)|
 
 # 환경 세팅 목록
 |링크|
