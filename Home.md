@@ -17,6 +17,7 @@
 |링크|
 |---|
 |[SSH를 사용하여 AWS 서버에 접속하기](https://github.com/innovationacademy-kr/swlabs-helper/wiki/SSH를-사용하여-AWS-서버에-접속하기)|
+|[인스턴스 셋업 방법](https://github.com/innovationacademy-kr/swlabs-helper/wiki/%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EC%85%8B%EC%97%85-%EB%B0%A9%EB%B2%95)|
 
 
 
